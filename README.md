@@ -6,9 +6,9 @@ Plugin para Autodesk Revit, com biblioteca de famílias e ferramentas de modelag
 
 Acesse a [versão mais recente](https://github.com/FamHub-Library/FamHub-Installer/releases/latest) e baixe o instalador na seção **Assets**.
 
-Para a versão **1.1.0**, o arquivo é **FamHub_v1.1.0_Revit2024.zip**. Os arquivos automáticos **Source code (zip)** e **Source code (tar.gz)** não são instaladores.
+Para a versão **1.1.1**, o arquivo é **FamHub_v1.1.1_Revit2024.zip**. Os arquivos automáticos **Source code (zip)** e **Source code (tar.gz)** não são instaladores.
 
-Confira as novidades na [Release 1.1.0](https://github.com/FamHub-Library/FamHub-Installer/releases/tag/v1.1.0).
+Confira as novidades na [Release 1.1.1](https://github.com/FamHub-Library/FamHub-Installer/releases/tag/v1.1.1).
 
 ## Compatibilidade
 
@@ -50,6 +50,26 @@ Você pode:
 A instalação da atualização continua sendo manual: baixe o novo pacote, feche o Revit, extraia o ZIP e execute **Instalar-FamHub.cmd**. O plugin não substitui arquivos enquanto o Revit está em uso.
 
 **Quem está na versão 1.0.0 precisa instalar a 1.1.0 manualmente uma vez para receber os próximos avisos.**
+
+## Solução de problemas
+
+### Erro ao carregar o FamHub no Revit (instalações da versão 1.1.0)
+
+Se você instalou a versão **1.1.0** a partir do ZIP baixado e o Revit mostra um erro ao carregar o `FamHub.dll` (por exemplo, `FileLoadException` com o código `0x80131515`), o Windows bloqueou os arquivos do plugin por terem vindo da internet.
+
+Para corrigir:
+
+1. Feche todas as janelas do Revit.
+2. Abra o **PowerShell** (no menu Iniciar, digite "PowerShell").
+3. Cole o comando abaixo e pressione Enter:
+
+   ```powershell
+   Get-ChildItem "$env:LOCALAPPDATA\FamHub" -Recurse -File | Unblock-File
+   ```
+
+4. Abra o Revit 2024 novamente.
+
+Outra opção é instalar a [versão 1.1.1](https://github.com/FamHub-Library/FamHub-Installer/releases/tag/v1.1.1), cujo instalador já desbloqueia os arquivos automaticamente. Como o plugin com esse erro não chega a abrir, o aviso de atualização não aparece: a instalação precisa ser feita manualmente.
 
 ## Sobre os repositórios
 
