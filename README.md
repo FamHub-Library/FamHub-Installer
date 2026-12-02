@@ -58,4 +58,4 @@ A instalação da atualização continua sendo manual: baixe o novo pacote, fech
 
 ## Estado de validação
 
-O FamHub está em fase de testes. A versão 1.1.0 passou pela compilação e pelos testes automatizados realizados durante a preparação do pacote; a validação final dentro do Revit ainda está pendente.
+O FamHub foi testado no Revit 2024 em ambiente controlado. Esses testes não abrangem todos os cenários de uso, e nem todos os bugs foram resolvidos. Algumas ferramentas estão em modo experimental e poderão receber correções e melhorias nas próximas atualizações.
