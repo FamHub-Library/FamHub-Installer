@@ -13,7 +13,7 @@ Confira as novidades na [Release 1.1.0](https://github.com/FamHub-Library/FamHub
 ## Compatibilidade
 
 - Windows com Autodesk Revit **2024** instalado.
-- Este pacote não oferece compatibilidade com Revit 2025 ou posterior.
+- O pleno funcionamento no **Revit 2025 ou posterior não é garantido**, pois essas versões ainda não foram validadas. O pacote e o instalador atuais são destinados ao Revit 2024.
 
 ## Como instalar
 
